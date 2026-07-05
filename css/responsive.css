@@ -1,0 +1,139 @@
+/* ==========================================
+   MEDIA QUERIES - ENFOQUE MOBILE FIRST
+   ========================================== */
+
+/* ----- TABLETA (≥ 768px) ----- */
+@media (min-width: 768px) {
+    .hero-text h1 {
+        font-size: 4rem;
+    }
+    
+    .hero-text p {
+        font-size: 1.4rem;
+    }
+    
+    .section-title {
+        font-size: 3rem;
+    }
+    
+    .card-img-top {
+        height: 220px;
+    }
+    
+    .indicators-section h2 {
+        font-size: 3.5rem;
+    }
+}
+
+/* ----- ESCRITORIO (≥ 992px) ----- */
+@media (min-width: 992px) {
+    .hero-section {
+        min-height: 85vh;
+    }
+    
+    .hero-text h1 {
+        font-size: 4.8rem;
+    }
+    
+    .hero-text p {
+        font-size: 1.6rem;
+    }
+    
+    .section-title {
+        font-size: 3.5rem;
+    }
+    
+    .card-img-top {
+        height: 250px;
+    }
+    
+    .navbar-nav {
+        gap: 0.5rem;
+    }
+}
+
+/* ----- PANTALLAS GRANDES (≥ 1200px) ----- */
+@media (min-width: 1200px) {
+    .hero-text h1 {
+        font-size: 5.5rem;
+    }
+    
+    .container {
+        max-width: 1140px;
+    }
+}
+
+/* ----- AJUSTES PARA MÓVILES (≤ 576px) ----- */
+@media (max-width: 576px) {
+    .hero-text h1 {
+        font-size: 2.2rem;
+    }
+    
+    .hero-text p {
+        font-size: 1rem;
+    }
+    
+    .section-title {
+        font-size: 1.8rem;
+    }
+    
+    .section-subtitle {
+        font-size: 1rem;
+        padding: 0 0.5rem;
+    }
+    
+    .card {
+        margin: 0 0.5rem;
+    }
+    
+    .card-img-top {
+        height: 180px;
+    }
+    
+    .indicators-section h2 {
+        font-size: 2.5rem;
+    }
+    
+    form {
+        padding: 1rem !important;
+    }
+    
+    .navbar-brand span {
+        font-size: 1rem;
+    }
+}
+/* ==========================================
+   AJUSTES RESPONSIVE DEL LOGO Y NAVBAR
+   ========================================== */
+
+/* Tablet y móviles grandes */
+@media (max-width: 991.98px) {
+    .navbar-brand img {
+        height: 30px;
+    }
+    .navbar-brand .text-teal {
+        font-size: 1rem;
+    }
+    .navbar {
+        padding-top: 4px;
+        padding-bottom: 4px;
+        min-height: 50px;
+    }
+}
+
+/* Móviles pequeños */
+@media (max-width: 576px) {
+    .navbar-brand img {
+        height: 25px;
+    }
+    .navbar-brand .text-teal {
+        font-size: 0.9rem;
+    }
+    .navbar-nav .nav-link {
+        font-size: 0.85rem;
+        padding: 6px 10px;
+    }
+    .navbar-brand {
+        gap: 5px;
+    }
+}

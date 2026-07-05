@@ -1,0 +1,150 @@
+/* ==========================================
+   VARIABLES GLOBALES (CSS Custom Properties)
+   ========================================== */
+:root {
+    /* Paleta de colores asignada */
+    --color-menta: #C6E3D2;
+    --color-azul-hielo: #D2EAF2;
+    --color-lavanda: #DDD8EC;
+    --color-teal: #496C68;
+    
+    /* Variables semánticas */
+    --color-primario: var(--color-teal);
+    --color-secundario: var(--color-azul-hielo);
+    --color-acento: var(--color-lavanda);
+    --color-fondo: #F8F9FA;
+    --color-texto: #212529;
+    --color-blanco: #FFFFFF;
+    
+    /* Tipografía */
+    --fuente-principal: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    --tamano-base: 16px;
+    
+    /* Espaciados */
+    --espaciado-sm: 0.5rem;
+    --espaciado-md: 1rem;
+    --espaciado-lg: 2rem;
+    --espaciado-xl: 4rem;
+    
+    /* Bordes y sombras */
+    --radio-borde: 12px;
+    --sombra-suave: 0 4px 20px rgba(73, 108, 104, 0.15);
+    --sombra-media: 0 8px 30px rgba(73, 108, 104, 0.25);
+}
+
+/* ==========================================
+   ESTILOS GENERALES
+   ========================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--fuente-principal);
+    font-size: var(--tamano-base);
+    color: var(--color-texto);
+    background-color: var(--color-fondo);
+    line-height: 1.6;
+    padding-top: 70px; /* Espacio para el navbar fijo */
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--color-primario);
+}
+
+a {
+    color: var(--color-primario);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #3a5552; /* Oscurecimiento del teal */
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ==========================================
+   UTILIDADES PERSONALIZADAS
+   ========================================== */
+.text-teal {
+    color: var(--color-teal);
+}
+
+.bg-teal {
+    background-color: var(--color-teal);
+}
+
+.bg-menta {
+    background-color: var(--color-menta);
+}
+
+.bg-azul-hielo {
+    background-color: var(--color-azul-hielo);
+}
+
+.bg-lavanda {
+    background-color: var(--color-lavanda);
+}
+
+.section-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--color-primario);
+    margin-bottom: 0.5rem;
+}
+
+.section-subtitle {
+    font-size: 1.1rem;
+    color: #6c757d;
+    max-width: 700px;
+    margin: 0 auto 1rem;
+}
+
+/* ==========================================
+   AJUSTES DEL LOGO Y NAVBAR
+   ========================================== */
+
+/* Ajuste del logo en el navbar */
+.navbar-brand img {
+    height: 35px;
+    width: auto;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+.navbar-brand img:hover {
+    transform: scale(1.05);
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.navbar-brand .text-teal {
+    color: var(--color-teal);
+    font-size: 1.2rem;
+}
+
+/* Ajuste del padding del navbar */
+.navbar {
+    padding-top: 6px;
+    padding-bottom: 6px;
+    min-height: 60px;
+}
+
+.navbar-nav .nav-link {
+    font-size: 0.9rem;
+    padding: 8px 12px;
+}
